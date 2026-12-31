@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090611">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>رسالة صغيرة بقلب كبير</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--bg:#090611;--purple:#a855f7;--lav:#e6c8ff;--silver:#e8dff4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font-family:'Cairo',sans-serif;background:radial-gradient(ellipse at 50% 20%,#29113f 0%,#12091e 38%,#07050d 78%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1px 1px at 10% 20%,#fff 98%,transparent),radial-gradient(2px 2px at 70% 30%,#d7a7ff 98%,transparent),radial-gradient(1px 1px at 40% 80%,#fff 98%,transparent),radial-gradient(1px 1px at 90% 70%,#c88cff 98%,transparent);background-size:180px 160px,230px 210px,150px 190px,200px 180px;animation:stars 18s linear infinite}
+@keyframes stars{to{background-position:180px 160px,-230px 210px,150px -190px,-200px 180px}}
+.wrap{width:min(92%,720px);margin:auto;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:38px 0;position:relative}
+.panel{text-align:center;width:100%;animation:rise 1s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.brand{font-family:'Amiri',serif;font-size:clamp(2.3rem,8vw,4.5rem);font-weight:700;letter-spacing:1px;color:#f5eaff;text-shadow:0 0 18px #a855f7,0 0 42px #6b21a8;margin:0}
+.by{font-family:'Amiri',serif;font-size:1.25rem;color:#e4c8ff;letter-spacing:1px;margin:2px 0 30px;text-shadow:0 0 12px #a855f7}
+.hint{display:inline-block;color:#f1ddff;font-family:'Amiri',serif;font-size:1.35rem;font-weight:700;margin:0 0 22px;padding:9px 27px;border:1px solid #c99bff;border-radius:15px;background:linear-gradient(135deg,#29113d,#10091b);box-shadow:0 0 16px #a855f766,inset 0 0 14px #c084fc22;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.55}}
+.card-stage{perspective:1200px;display:flex;justify-content:center}
+.card{touch-action:manipulation;user-select:none;-webkit-tap-highlight-color:transparent;width:min(86vw,390px);height:245px;border:1px solid #e0bdff;border-radius:24px;cursor:pointer;position:relative;transform-style:preserve-3d;transition:transform 1.25s cubic-bezier(.2,.8,.2,1);background:linear-gradient(145deg,#54216f 0%,#241032 42%,#0d0918 100%);box-shadow:0 0 25px #a855f788,0 0 70px #7e22ce44,inset 0 0 35px #e9d5ff22}
+.card:before{content:"";position:absolute;inset:11px;border:1px solid #e2c3ff;border-radius:16px;opacity:.85;box-shadow:inset 0 0 22px #d8a7ff18}
+.card:after{content:"";position:absolute;inset:0;border-radius:24px;background:linear-gradient(115deg,transparent 20%,#ffffff12 48%,transparent 72%);pointer-events:none}
+.card.flipped{transform:rotateY(180deg)}
+.front,.back{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;backface-visibility:hidden;padding:25px}
+.front{transform:rotateY(180deg);font-family:'Amiri',serif;font-size:clamp(1.25rem,4.5vw,1.65rem);font-weight:700;line-height:2.05;color:#fff;text-shadow:0 0 12px #bd7aff;padding:32px}
+.back{font-size:1.05rem;color:#f1dfff;letter-spacing:2px}
+.card.flipped .back{opacity:0}
+.hidden{display:none!important}
+.message{margin:28px auto 0;padding:25px 22px;border:1px solid #9d62c9;border-radius:20px;background:linear-gradient(145deg,#1c1029dd,#0d0917ee);box-shadow:0 0 30px #8b35bf35;line-height:2.25;font-family:'Amiri',serif;font-size:clamp(1.1rem,3.8vw,1.45rem);text-align:center;animation:rise .8s ease both}
+.message .lead{font-size:1.55em;color:#f0d6ff;text-shadow:0 0 12px #a855f7}
+.signature{display:block;margin-top:20px;font-size:1.65em;color:#f4dfff;text-shadow:0 0 14px #a855f7}
+.action{margin:24px auto 0;padding:13px 28px;border:1px solid #d7b1f2;border-radius:14px;background:linear-gradient(120deg,#6b21a8,#32114d);color:white;font:600 1rem 'Cairo',sans-serif;box-shadow:0 0 18px #a855f766;cursor:pointer;transition:.25s}
+.action:hover{transform:translateY(-3px);box-shadow:0 0 28px #c084fcaa}
+.final-box{margin:18px auto 0;width:min(90%,390px);padding:20px;border-radius:16px;border:1px solid #c084fc;background:linear-gradient(135deg,#241033,#100a1b);box-shadow:0 0 25px #a855f766;color:#f4e6ff;font-size:1.2rem;animation:rise .7s ease both}
+.spark{position:fixed;pointer-events:none;font-size:18px;animation:float 2.5s ease-out forwards;z-index:5}
+@keyframes float{to{transform:translateY(-130px) rotate(220deg);opacity:0}}
+footer{margin-top:30px;color:#806a95;font-size:.75rem}
+.feedback{width:min(94%,540px);margin:34px auto 0;padding:17px 18px;border:1px solid #c99bff;border-radius:18px;background:linear-gradient(135deg,#29113d,#10091b);box-shadow:0 0 18px #a855f766,inset 0 0 16px #c084fc20;color:#f0ddff;font-family:'Amiri',serif;font-size:1.12rem;line-height:2}
+.feedback a{display:inline-block;margin-top:9px;padding:5px 23px;border:1px solid #e0bdff;border-radius:12px;color:#fff;text-decoration:none;font-family:'Amiri',serif;font-size:1.25rem;font-weight:700;text-shadow:0 0 10px #c084fc;box-shadow:0 0 14px #a855f766}
+.feedback a:hover{background:#54216f}
+
+.gate{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:22px;background:radial-gradient(ellipse at 50% 30%,#32134b,#10091b 55%,#07050d);transition:opacity .7s,visibility .7s}
+.gate.off{opacity:0;visibility:hidden;pointer-events:none}
+.gate-card{width:min(100%,440px);padding:30px 24px;text-align:center;border:1px solid #c99bff;border-radius:24px;background:linear-gradient(145deg,#21102f,#090611);box-shadow:0 0 30px #a855f777,inset 0 0 28px #c084fc18;animation:rise .9s ease both}
+.gate-title{font:700 clamp(1.35rem,5vw,1.8rem) 'Amiri',serif;color:#f4dcff;text-shadow:0 0 14px #a855f7;margin:0 0 16px}
+.password-row{display:flex;gap:9px;justify-content:center;align-items:center;flex-wrap:wrap;margin:14px 0 22px}
+.password{direction:ltr;letter-spacing:3px;font:700 1.15rem 'Cairo',sans-serif;color:#fff;padding:11px 17px;border:1px solid #9d62c9;border-radius:12px;background:#120b1c;box-shadow:inset 0 0 12px #a855f733}
+.copy{padding:10px 16px;border:1px solid #d7b1f2;border-radius:12px;background:#32114d;color:#fff;font:600 .9rem 'Cairo',sans-serif;cursor:pointer}
+.gate-input{width:100%;padding:13px 15px;border:1px solid #a855f7;border-radius:12px;background:#0c0813;color:#fff;text-align:center;font:600 1rem 'Cairo',sans-serif;outline:none;letter-spacing:2px}
+.gate-input:focus{box-shadow:0 0 18px #a855f788}
+.gate-enter{width:100%;margin-top:13px;padding:12px;border:1px solid #d7b1f2;border-radius:12px;background:linear-gradient(120deg,#6b21a8,#32114d);color:#fff;font:700 1rem 'Cairo',sans-serif;cursor:pointer;box-shadow:0 0 18px #a855f766}
+.gate-status{min-height:28px;margin:12px 0 0;color:#e6c8ff;font-size:.9rem}
+main.locked{visibility:hidden;opacity:0}
+main.unlocked{visibility:visible;opacity:1;transition:opacity .8s}
+@media(max-width:480px){.gate-card{padding:25px 18px}.card{height:230px}.message{padding:20px 15px}}
+</style>
+</head>
+<body>
+<section class="gate" id="gate" aria-label="شاشة كلمة المرور">
+  <div class="gate-card">
+    <h2 class="gate-title">انسخى الباسورد عشان الهدية بتاعتك تفتح</h2>
+    <div class="password-row">
+      <span class="password" id="passwordText">M.M.A.A.S</span>
+      <button class="copy" id="copyPassword" type="button">نسخ</button>
+    </div>
+    <form id="passwordForm">
+      <input class="gate-input" id="passwordInput" type="password" placeholder="حطي الباسورد" autocomplete="off" aria-label="حطي الباسورد">
+      <button class="gate-enter" type="submit">دخول</button>
+    </form>
+    <p class="gate-status" id="gateStatus" aria-live="polite"></p>
+  </div>
+</section>
+<main class="wrap locked" id="mainContent"><section class="panel">
+<h1 class="brand">Mαℓαк Eѕѕαм</h1>
+<div class="by">Tнє Dєѕιgηєя</div>
+<p class="hint" id="hint">اِضْغَطِي عَلَى الْكَارْت</p>
+<div class="card-stage" id="stage">
+<div class="card" id="card" role="button" tabindex="0" aria-label="افتحي الكارت">
+<div class="back" aria-hidden="true"></div>
+<div class="front">اللهم لا تجعل في قلبها أمنية إلا وحققتها، ولا دعوة إلا أجبتها 🕊❤</div>
+</div></div>
+<div id="revealWrap" class="hidden"><button class="action" id="revealMessage">بعد ما تقرئى اضغطى هنا</button></div>
+<div id="letter" class="hidden">
+<div class="message">
+<div class="lead">ابـتـسـمـى فـلا جـمـيـلـة إلا أنـتـى 💎❤</div>
+بما إننا داخلين على امتحانات، سواء كنتِ ثانوي أو حتى بكالوريا أو تمريض، فحبيت أقولك:
+<br><br>
+الدنيا مش مستاهلة. إنتِ بس مطلوب منك إنك تذاكري، تحافظي على صلاتك، وتقرئي قرآن على الأقل صفحة قبل ما تنامي، واعملي اللي عليكي.
+<br><br>
+خليكي شاطرة في مذاكرتك وقريبة من ربنا، ومتكسليش بجد؛ الكسل مش هينفعك.
+<br><br>
+وكمان فكك من أي حاجة بتزعلك أو تدايقك وتعكر مزاجك؛ بتضري نفسك على الفاضي، وفي الآخر إنتِ اللي بتتأذي. فكبّري دماغك.
+<br><br>
+طالما مركزة في مذاكرتك وقريبة من ربنا، فإحنا عايزين إيه أكتر من كده؟ وخليكي دايمًا راضية عن نفسك وعن اللي بتعمليه، وامشي في طريقك اللي اخترتيه.
+<br><br>
+وبتمنى من كل واحدة دخلت على الـ QR إني أقولها: أنا واثقة فيكي إنك هتحققي اللي نفسك فيه. إنتِ مش قليلة أبدًا؛ ثقي في نفسك وفي ربنا، وهتلاقي نفسك وصلتي للي بتحلمي بيه.
+<span class="signature">Mαℓαк Eѕѕαм</span>
+</div>
+<button class="action" id="read">قرأتى الرسالة؟</button>
+</div>
+<div id="afterRead" class="hidden"><button class="action" id="happy">فرحتى؟</button></div>
+<div id="afterHappy" class="hidden"><div class="final-box">وأنا كمان فرحت 💜✨</div></div>
+<footer class="feedback hidden" id="feedback">
+      <div>لَوْ حَابَّة تِخْشِي تِقُولِيلي رَأْيِك فِي الْهَدِيَّة، لَوْ عَجْبَتِك شَاتِي أَهُوَ 💜</div>
+      <a href="http://wa.me/malakessam11?s=t" target="_blank" rel="noopener noreferrer">Mαℓαк Eѕѕαм</a>
+    </footer>
+</section></main>
+<script>
+const gate=document.getElementById('gate'),mainContent=document.getElementById('mainContent');
+const passwordInput=document.getElementById('passwordInput'),gateStatus=document.getElementById('gateStatus');
+document.getElementById('copyPassword').addEventListener('click',async()=>{
+  const value='M.M.A.A.S';
+  try{await navigator.clipboard.writeText(value);gateStatus.textContent='تم النسخ ✓';}
+  catch(e){passwordInput.value=value;passwordInput.type='text';passwordInput.select();gateStatus.textContent='تم تحديد كلمة المرور؛ انسخيها ✓';}
+});
+document.getElementById('passwordForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  if(passwordInput.value.trim()==='M.M.A.A.S'){
+    sound(700);gate.classList.add('off');mainContent.classList.remove('locked');mainContent.classList.add('unlocked');
+    setTimeout(()=>gate.remove(),800);
+  }else{gateStatus.textContent='كلمة المرور غير صحيحة، حاولي مرة أخرى';passwordInput.value='';passwordInput.focus();sound(220);}
+});
+const card=document.getElementById('card'),letter=document.getElementById('letter'),hint=document.getElementById('hint');
+function sound(freq=660){try{const c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=freq;o.type='sine';g.gain.setValueAtTime(.0001,c.currentTime);g.gain.exponentialRampToValueAtTime(.07,c.currentTime+.03);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+.35);o.start();o.stop(c.currentTime+.36)}catch(e){}}
+function burst(){for(let i=0;i<24;i++){const s=document.createElement('span');s.className='spark';s.textContent=['✦','✧','💜','✨'][i%4];s.style.left=Math.random()*100+'vw';s.style.top=(55+Math.random()*35)+'vh';document.body.appendChild(s);setTimeout(()=>s.remove(),2600)}}
+function openCard(){if(card.classList.contains('flipped'))return;card.classList.add('flipped');hint.classList.add('hidden');sound(520);setTimeout(()=>{document.getElementById('revealWrap').classList.remove('hidden');burst()},850)}
+card.addEventListener('click',openCard);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCard()}});
+document.getElementById('revealMessage').onclick=()=>{document.getElementById('revealWrap').classList.add('hidden');letter.classList.remove('hidden');sound(640);burst()};
+document.getElementById('read').onclick=()=>{sound(720);document.getElementById('afterRead').classList.remove('hidden');document.getElementById('read').classList.add('hidden');burst()};
+document.getElementById('happy').onclick=()=>{sound(880);document.getElementById('afterHappy').classList.remove('hidden');document.getElementById('afterRead').classList.add('hidden');document.getElementById('feedback').classList.remove('hidden');burst()};
+</script>
+</body></html>
